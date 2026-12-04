@@ -117,10 +117,3 @@ python watch.py --seed 0   # results/q_learning_seed0.gif 저장
 - DQN은 시드 0, 1, 3에서 성공률 100%였고 시드 2는 평가에서 모두 실패했습니다.
 - 보상을 수정하면 Q-learning의 학습 중간 구간(2,001 ~ 3,000 에피소드)의 성공률이
   43%에서 62%(속도 보너스), 77%(높이 보너스)로 올랐습니다.
-
-자세한 분석은 최종 보고서에 있습니다.
-
-## 참고
-
-- Gymnasium Mountain Car 문서: https://gymnasium.farama.org/environments/classic_control/mountain_car/
-- DQN 코드는 수업 자료의 [프로그램 7-2]를 MountainCar에 맞게 수정했습니다.
